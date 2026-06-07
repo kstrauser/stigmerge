@@ -1,0 +1,23 @@
+Cargo.toml
+  0d44c56606bce0d5 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.2",
+  "base_commit_sha": "51a024d590317efd055b2147c31fbdd063aa75bc",
+  "prompts": {
+    "0d44c56606bce0d5": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "126a9b90-37e1-499a-9e9e-f4425f2c4346",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Kirk Strauser",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
