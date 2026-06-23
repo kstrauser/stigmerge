@@ -1,0 +1,21 @@
+stigmerge-fileindex/src/from_file_tests.rs
+  s_ec917e48cbb2fa::t_50c073dbece615 26,74,109
+stigmerge-peer/src/proto/index.rs
+  s_ec917e48cbb2fa::t_705673b5e47b71 133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.10",
+  "base_commit_sha": "f1412f648be4d061939d8e35db544fc282f15c80",
+  "prompts": {},
+  "sessions": {
+    "s_ec917e48cbb2fa": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "3d8a3f77-d75b-4201-afb0-58b681103866",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
