@@ -1,0 +1,29 @@
+Cargo.toml
+  82a578e47a27cd63 8-10,45
+stigmerge-fileindex/src/from_file_tests.rs
+  82a578e47a27cd63 26,74,109
+stigmerge-peer/src/proto/index.rs
+  82a578e47a27cd63 133
+stigmerge-peer/src/share_announcer.rs
+  82a578e47a27cd63 129,191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.2",
+  "base_commit_sha": "f681b8dd8a93c37040106c4886fd1a52f0f0a77b",
+  "prompts": {
+    "82a578e47a27cd63": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "a111d236-6ed9-44c4-8cc6-af41403b8dda",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Kirk Strauser",
+      "messages": [],
+      "total_additions": 14,
+      "total_deletions": 11,
+      "accepted_lines": 10,
+      "overriden_lines": 0
+    }
+  }
+}
