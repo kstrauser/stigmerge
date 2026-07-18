@@ -1,0 +1,56 @@
+Cargo.toml
+  681bed315c476b16 41
+  58bd6732677b6999 42
+stigmerge-fileindex/src/from_file_tests.rs
+  58bd6732677b6999 26,74,109
+stigmerge-peer/src/share_announcer.rs
+  1888cf1c6f833cde 129,191
+stigmerge-peer/src/proto/index.rs
+  58bd6732677b6999 133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.2",
+  "base_commit_sha": "fddc6d0fe0bad33953ba0e0d5c009129f8b51ed9",
+  "prompts": {
+    "1888cf1c6f833cde": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "f2773a98-7ce6-4236-9478-7255994c7e27",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Kirk Strauser",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    },
+    "58bd6732677b6999": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "1e265a16-da6d-45b1-b87c-f15fcaea83a2",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Kirk Strauser",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 4,
+      "accepted_lines": 5,
+      "overriden_lines": 0
+    },
+    "681bed315c476b16": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "01cbfeaa-d2b5-40f9-810a-ea2c1ae9836d",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
