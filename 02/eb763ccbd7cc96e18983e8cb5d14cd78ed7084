@@ -1,0 +1,27 @@
+Cargo.lock
+  s_02ac85d672c0a9::t_986a84d30426bf 1610,1612,1617,1623,1631,1633,1637,1639,1647,1649,1658,1660,1682,1684,1750,1752,2824,2835,2976,2978,3093,3095,3107,3109,3199,3201,3211,3231,3248-3249,3253,3257-3276,3292,3294,3308,3340,3342
+stigmerge-peer/src/record.rs
+  s_02ac85d672c0a9::t_947e3eb086792f 7,53,55-68,74,96-103,120-122
+stigmerge-peer/src/share_resolver.rs
+  s_02ac85d672c0a9::t_68b7f9ee293d77 346,350,360-408,419,432-439,528,540-547,558,577
+Cargo.toml
+  s_02ac85d672c0a9::t_d339219d4d0335 41-42
+stigmerge-peer/Cargo.toml
+  s_02ac85d672c0a9::t_c48fed678dfb8e 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "02eb763ccbd7cc96e18983e8cb5d14cd78ed7084",
+  "prompts": {},
+  "sessions": {
+    "s_02ac85d672c0a9": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "2e24279a-5d95-4a4f-8d25-47f2576dc84b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
