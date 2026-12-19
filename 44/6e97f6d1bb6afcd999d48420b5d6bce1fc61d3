@@ -1,0 +1,19 @@
+stigmerge/src/app.rs
+  s_92e27438a5db82::t_21e346a28de84f 41,44-46,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "446e97f6d1bb6afcd999d48420b5d6bce1fc61d3",
+  "prompts": {},
+  "sessions": {
+    "s_92e27438a5db82": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "74157b97-bc61-43b8-9359-10438ab3142a",
+        "model": "claude-fable-5.2"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
