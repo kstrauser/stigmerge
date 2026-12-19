@@ -1,0 +1,22 @@
+flake.nix
+  s_92e27438a5db82::t_bc544767ddcec5 32
+  s_92e27438a5db82::t_d49d47ffaee1fd 22-24
+flake.lock
+  s_92e27438a5db82::t_45b9db3bff4f48 66-67,70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a3803132c3cd3f690069beeb9138eb71895f9569",
+  "prompts": {},
+  "sessions": {
+    "s_92e27438a5db82": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "74157b97-bc61-43b8-9359-10438ab3142a",
+        "model": "claude-fable-5.2"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
