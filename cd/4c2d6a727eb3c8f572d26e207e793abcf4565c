@@ -1,0 +1,19 @@
+scripts/e2e_seed_fetch.sh
+  s_92e27438a5db82::t_ae8fc518238a6f 8-9,14-22,29-30,33-38,48,65,68,79-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cd4c2d6a727eb3c8f572d26e207e793abcf4565c",
+  "prompts": {},
+  "sessions": {
+    "s_92e27438a5db82": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "74157b97-bc61-43b8-9359-10438ab3142a",
+        "model": "claude-fable-5.2"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
