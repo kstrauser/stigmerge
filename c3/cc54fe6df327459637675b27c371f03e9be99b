@@ -1,0 +1,25 @@
+stigmerge-peer/examples/syncer.rs
+  s_92e27438a5db82::t_32bb2ecfae8f17 98
+stigmerge-peer/src/proto/index.rs
+  s_92e27438a5db82::t_fc3939c951c66e 111-113
+stigmerge-peer/src/tests/mod.rs
+  s_92e27438a5db82::t_0d7ca0000428ac 8-10
+stigmerge-fileindex/src/from_file_tests.rs
+  s_92e27438a5db82::t_ab95cb121a6c3d 11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3cc54fe6df327459637675b27c371f03e9be99b",
+  "prompts": {},
+  "sessions": {
+    "s_92e27438a5db82": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "74157b97-bc61-43b8-9359-10438ab3142a",
+        "model": "claude-fable-5.2"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
