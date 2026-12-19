@@ -1,0 +1,34 @@
+stigmerge-peer/src/share_announcer.rs
+  s_92e27438a5db82::t_86b0a7cf5b3acb 217-222,224-246
+  s_92e27438a5db82::t_0d4ec10a5bb510 223
+  s_92e27438a5db82::t_d34df6117fe9f1 11-14
+  s_92e27438a5db82::t_293f7c9a91c93e 283-289,291,294-297,304,309-329
+  s_92e27438a5db82::t_87e2e2a4b4e1b9 26
+  s_92e27438a5db82::t_352354e4c8551f 118-125
+  s_92e27438a5db82::t_14437485d1899f 493-600
+  s_92e27438a5db82::t_b4851cb35fc7b9 47-49
+  s_92e27438a5db82::t_6fec83a9e3f097 117
+  s_92e27438a5db82::t_9b3b0c7c2f220d 247
+  s_92e27438a5db82::t_85acd7fb9af8bd 330
+  s_92e27438a5db82::t_6afecca3192144 601-603
+  s_92e27438a5db82::t_1b6a55edaf57f1 137
+stigmerge/src/app.rs
+  s_92e27438a5db82::t_9b2d05fea4dda6 86,88
+  s_92e27438a5db82::t_cacb5e67cb6c2b 89-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4caf23e52cfdb15a0c5024b5aabd8e09340af58c",
+  "prompts": {},
+  "sessions": {
+    "s_92e27438a5db82": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "74157b97-bc61-43b8-9359-10438ab3142a",
+        "model": "claude-fable-5.2"
+      },
+      "human_author": "Kirk Strauser <kirk@strauser.com>"
+    }
+  }
+}
